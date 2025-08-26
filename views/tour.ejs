@@ -1,0 +1,10 @@
+<!-- filepath: c:\Users\ASUS\OneDrive\Máy tính\ai-chat-server\backend-chat\views\tour.ejs -->
+<% if (
+  tour &&
+  typeof tour.name !== 'undefined' &&
+  tour.name !== null &&
+  tour.name !== '' &&
+  tour.name !== 'undefined'
+) { %>
+  <span><%= tour.name %></span>
+<% } %>

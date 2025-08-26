@@ -1,0 +1,1 @@
+{tour?.name && tour.name !== 'undefined' && tour.name !== '' && tour.name !== null && <span>{tour.name}</span>}
